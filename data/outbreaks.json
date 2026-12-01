@@ -1,7 +1,7 @@
 {
   "meta": {
     "demo": false,
-    "stand": "2026-11-20T05:54:29+01:00",
+    "stand": "2026-12-01T17:02:37+01:00",
     "hinweis": "Abgleich mit FLI-Risikoeinschätzung vom 06.11.2026 sowie Landes- und Kreismeldungen. ND 2026: Bayern vollständig (LGL), Brandenburg bis 31.03.2026; spätere ND-Ausbrüche in Brandenburg (April/Mai) noch unvollständig. Wildvogelfälle nur, soweit ein Landkreis genannt ist.",
     "felder": {
       "seuche": "hpai = Geflügelpest (aviäre Influenza) | nd = Newcastle-Krankheit",
@@ -744,6 +744,66 @@
       "aufgehoben_am": null,
       "quelle": "https://www.proplanta.de/agrar-nachrichten/tier/erster-gefluegelgrippe-fall-in-nrw_article1795000558.html",
       "hinweis": "Datum ungefähr: FLI-Nachweis, Mitteilung Kreis Wesel am 18.11.2026; Ente am 05.11.2026 erlegt. Erster HPAI-Fall der Saison in NRW. Keine Sperrzonen."
+    },
+    {
+      "id": "gp-20261120-01051-eddelak",
+      "ags": "01051",
+      "seuche": "hpai",
+      "kategorie": "gefluegel",
+      "tierart": "Gewerbliche Geflügelhaltung, Eddelak",
+      "subtyp": "H5N1",
+      "festgestellt_am": "2026-11-20",
+      "aufgehoben_am": null,
+      "quelle": "https://www.lksh.de/aktuelles/nachrichten/news/artikel/show/gefluegelpest-weitere-ausbrueche-in-den-kreisen-dithmarschen-nordfriesland-und-rendsburg-eckernfoerde-bestaetigt",
+      "hinweis": "FLI-Bestätigung laut MLLEV SH / dpa am 20.11.2026; Ort Eddelak laut https://gerati.de/2026/11/21/vogelgrippe-in-schleswig-holstein-trifft-gefluegelbetrieb-in-eddelak/. Bestand getötet. Schutzzone 3 km, Überwachungszone 10 km (reicht bis Kreis Steinburg)."
+    },
+    {
+      "id": "gp-20261125-13073-thiessow",
+      "ags": "13073",
+      "seuche": "hpai",
+      "kategorie": "gefluegel",
+      "tierart": "Private Geflügelhaltung, Ostseebad Mönchgut OT Thiessow (Rügen)",
+      "subtyp": "H5N1",
+      "festgestellt_am": "2026-11-25",
+      "aufgehoben_am": null,
+      "quelle": "https://www.sundblick.info/gefluegelpestausbruch-auf-ruegen/",
+      "hinweis": "Amtliche Feststellung am 25.11.2026 laut Mitteilung des Landkreises Vorpommern-Rügen. Schutzzone 3 km, Überwachungszone 10 km."
+    },
+    {
+      "id": "gp-20261126-03352-geestland",
+      "ags": "03352",
+      "seuche": "hpai",
+      "kategorie": "gefluegel",
+      "tierart": "Geflügelhof (rund 250 Tiere), Stadt Geestland",
+      "subtyp": "H5",
+      "festgestellt_am": "2026-11-26",
+      "aufgehoben_am": null,
+      "quelle": "https://www.proplanta.de/agrar-nachrichten/tier/vogelgrippe-im-landkreis-cuxhaven_article1795696612.html",
+      "hinweis": "Datum ungefähr: Meldung dpa/lni vom 26.11.2026 nach Angaben der Kreisverwaltung. Schutzzone eingerichtet, Überwachungszone 10 km (u. a. Bremerhaven-Leherheide). N-Typ nicht genannt."
+    },
+    {
+      "id": "gp-20261130-03453-boesel",
+      "ags": "03453",
+      "seuche": "hpai",
+      "kategorie": "gefluegel",
+      "tierart": "Putenmast (rund 10.000 Putenhähne), Gemeinde Bösel",
+      "subtyp": "H5N1",
+      "festgestellt_am": "2026-11-30",
+      "aufgehoben_am": null,
+      "quelle": "https://nordnews.de/gefluegelpest-ausbruch-in-einem-putenbetrieb-in-der-gemeinde-boesel-vom-fli-bestaetigt/",
+      "hinweis": "Datum ungefähr: FLI-bestätigt, Mitteilung LK Cloppenburg vom 30.11.2026 (Tiere bereits getötet). Sperrzone ab 01.12.2026, reicht in LK Ammerland und Oldenburg."
+    },
+    {
+      "id": "nd-20261123-09577-weissenburg",
+      "ags": "09577",
+      "seuche": "nd",
+      "kategorie": "wildvogel",
+      "tierart": "Verendete Stadttauben, Weißenburg i. Bay.",
+      "subtyp": "Aviäres Orthoavulavirus 1 (Taubentyp)",
+      "festgestellt_am": "2026-11-23",
+      "aufgehoben_am": null,
+      "quelle": "https://www.nn.de/region/gunzenhausen/newcastle-virus-bei-tauben-entdeckt-weissenburg-unterstreicht-impfverpflichtung-fur-huhner-1.15364165",
+      "hinweis": "Datum ungefähr: LGL-Nachweis „im November“, Meldung vom 23.11.2026. Keine Geflügelhaltung betroffen; Landratsamt weist auf ND-Impfpflicht hin."
     }
   ]
 }
