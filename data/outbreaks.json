@@ -1,8 +1,8 @@
 {
   "meta": {
     "demo": false,
-    "stand": "2026-12-01T17:02:37+01:00",
-    "hinweis": "Abgleich mit FLI-Risikoeinschätzung vom 06.11.2026 sowie Landes- und Kreismeldungen. ND 2026: Bayern vollständig (LGL), Brandenburg bis 31.03.2026; spätere ND-Ausbrüche in Brandenburg (April/Mai) noch unvollständig. Wildvogelfälle nur, soweit ein Landkreis genannt ist.",
+    "stand": "2026-12-11T20:42:07+01:00",
+    "hinweis": "Abgleich mit FLI-Risikoeinschätzung vom 09.12.2026 sowie Landes- und Kreismeldungen. ND 2026: Bayern vollständig (LGL), Brandenburg bis 31.03.2026; spätere ND-Ausbrüche in Brandenburg (April/Mai) noch unvollständig. Wildvogelfälle nur, soweit ein Landkreis genannt ist.",
     "felder": {
       "seuche": "hpai = Geflügelpest (aviäre Influenza) | nd = Newcastle-Krankheit",
       "kategorie": "gefluegel (inkl. gehaltene Vögel) | wildvogel",
@@ -804,6 +804,174 @@
       "aufgehoben_am": null,
       "quelle": "https://www.nn.de/region/gunzenhausen/newcastle-virus-bei-tauben-entdeckt-weissenburg-unterstreicht-impfverpflichtung-fur-huhner-1.15364165",
       "hinweis": "Datum ungefähr: LGL-Nachweis „im November“, Meldung vom 23.11.2026. Keine Geflügelhaltung betroffen; Landratsamt weist auf ND-Impfpflicht hin."
+    },
+    {
+      "id": "gp-20261203-03453-boesel-2",
+      "ags": "03453",
+      "seuche": "hpai",
+      "kategorie": "gefluegel",
+      "tierart": "Puten (ca. 7.800 Tiere, 17 Wochen), Gemeinde Bösel",
+      "subtyp": "HPAI (Subtyp nicht genannt)",
+      "festgestellt_am": "2026-12-03",
+      "aufgehoben_am": null,
+      "quelle": "https://nordnews.de/gefluegelpest-ausbruch-in-einem-putenbetrieb-in-der-gemeinde-boesel-vom-fli-bestaetigt-2/",
+      "hinweis": "Datum ungefähr: FLI-Bestätigung vor Veröffentlichung am 04.12.2026 (2. Ausbruch im LK Cloppenburg seit 30.11.)."
+    },
+    {
+      "id": "gp-20261204-03453-boesel-3",
+      "ags": "03453",
+      "seuche": "hpai",
+      "kategorie": "gefluegel",
+      "tierart": "Puten (ca. 16.700 Tiere, 16 Wochen), Gemeinde Bösel",
+      "subtyp": "HPAI (Subtyp nicht genannt)",
+      "festgestellt_am": "2026-12-04",
+      "aufgehoben_am": null,
+      "quelle": "https://regionalupdate.de/2026/12/05/gefluegelpest-boesel-zwei-putenbetriebe-sperrzone-barssel-5-dezember-2026/",
+      "hinweis": "Datum ungefähr: FLI-bestätigt, gemeldet 05.12.2026; Allgemeinverfügung nennt amtliche Feststellung am 04.12.2026."
+    },
+    {
+      "id": "gp-20261204-03453-boesel-4",
+      "ags": "03453",
+      "seuche": "hpai",
+      "kategorie": "gefluegel",
+      "tierart": "Puten (ca. 13.100 Tiere, 9 Wochen), Gemeinde Bösel",
+      "subtyp": "HPAI (Subtyp nicht genannt)",
+      "festgestellt_am": "2026-12-04",
+      "aufgehoben_am": null,
+      "quelle": "https://regionalupdate.de/2026/12/05/gefluegelpest-boesel-zwei-putenbetriebe-sperrzone-barssel-5-dezember-2026/",
+      "hinweis": "Datum ungefähr: FLI-bestätigt, gemeldet 05.12.2026; Allgemeinverfügung nennt amtliche Feststellung am 04.12.2026."
+    },
+    {
+      "id": "gp-20261205-03453-garrel",
+      "ags": "03453",
+      "seuche": "hpai",
+      "kategorie": "gefluegel",
+      "tierart": "Puten (ca. 7.200 Tiere, 17 Wochen), Gemeinde Garrel",
+      "subtyp": "HPAI (Subtyp nicht genannt)",
+      "festgestellt_am": "2026-12-05",
+      "aufgehoben_am": null,
+      "quelle": "https://nordnews.de/gefluegelpest-ausbruch-in-einem-putenbetrieb-in-der-gemeinde-garrel-vom-fli-bestaetigt/",
+      "hinweis": "Datum ungefähr: FLI-bestätigt, gemeldet 06.12.2026."
+    },
+    {
+      "id": "gp-20261209-03453-garrel-2",
+      "ags": "03453",
+      "seuche": "hpai",
+      "kategorie": "gefluegel",
+      "tierart": "Puten (ca. 4.500 Tiere, 15 Wochen), Gemeinde Garrel",
+      "subtyp": "HPAI (Subtyp nicht genannt)",
+      "festgestellt_am": "2026-12-09",
+      "aufgehoben_am": null,
+      "quelle": "https://nordnews.de/weiterer-gefluegelpest-ausbruch-in-einem-putenbetrieb/",
+      "hinweis": "Datum ungefähr: FLI-bestätigt, gemeldet 10.12.2026; Sperrzone ab 10.12.2026. 6. Ausbruch im LK Cloppenburg seit 30.11."
+    },
+    {
+      "id": "gp-20261205-16065-friedrichsrode",
+      "ags": "16065",
+      "seuche": "hpai",
+      "kategorie": "gefluegel",
+      "tierart": "Puten (ca. 11.300 Tiere), Helbedündorf OT Friedrichsrode",
+      "subtyp": "H5N1",
+      "festgestellt_am": "2026-12-05",
+      "aufgehoben_am": null,
+      "quelle": "https://www.kyffhaeuser.de/ausbruch-der-gefluegelpest-im-kyffhaeuserkreis/",
+      "hinweis": "Nachweis TLV und Bestätigung FLI am 05.12.2026; erster Geflügelausbruch der Saison in Thüringen."
+    },
+    {
+      "id": "gp-20261206-03456-ringe",
+      "ags": "03456",
+      "seuche": "hpai",
+      "kategorie": "gefluegel",
+      "tierart": "Legehennen (knapp 40.000 Tiere), Ringe (SG Emlichheim)",
+      "subtyp": "HPAI (Subtyp nicht genannt)",
+      "festgestellt_am": "2026-12-06",
+      "aufgehoben_am": null,
+      "quelle": "https://regionalupdate.de/2026/12/07/gefluegelpest-ringe-stallpflicht-emsland-sperrzone-twist-dezember-2026/",
+      "hinweis": "FLI-Bestätigung am 06.12.2026; Zonen reichen bis LK Emsland und in die Niederlande."
+    },
+    {
+      "id": "gp-20261208-03458-neerstedt",
+      "ags": "03458",
+      "seuche": "hpai",
+      "kategorie": "gefluegel",
+      "tierart": "Putenhähne (ca. 13.000 Tiere), Dötlingen OT Neerstedt",
+      "subtyp": "H5N1",
+      "festgestellt_am": "2026-12-08",
+      "aufgehoben_am": null,
+      "quelle": "https://www.weser-kurier.de/landkreis-oldenburg/gemeinde-doetlingen/gefluegelpest-ist-im-kreis-oldenburg-angekommen-betrieb-in-neerstedt-doc88u6u0x92mcyw12gk5f",
+      "hinweis": "Datum ungefähr: Artikel vom 10.12.2026 nennt 'Dienstag' (08.12.) als Nachweistag, FLI-bestätigt."
+    },
+    {
+      "id": "gp-20261211-03256-warpe",
+      "ags": "03256",
+      "seuche": "hpai",
+      "kategorie": "gefluegel",
+      "tierart": "Geflügelhaltung (ca. 500 Tiere verschiedener Arten), Warpe (SG Grafschaft Hoya)",
+      "subtyp": "H5N1",
+      "festgestellt_am": "2026-12-11",
+      "aufgehoben_am": null,
+      "quelle": "https://www.lk-nienburg.de/portal/meldungen/gefluegelpest-im-landkreis-nienburg-901011430-21500.html?rubrik=8",
+      "hinweis": "Amtlich festgestellt durch Veterinäramt LK Nienburg am 11.12.2026 (Untersuchung LAVES); Ort laut Kartenausschnitt Warpe."
+    },
+    {
+      "id": "gp-20261202-08425-oepfingen",
+      "ags": "08425",
+      "seuche": "hpai",
+      "kategorie": "wildvogel",
+      "tierart": "Graugans, Öpfingen",
+      "subtyp": "H5N1",
+      "festgestellt_am": "2026-12-02",
+      "aufgehoben_am": null,
+      "quelle": "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/gefluegelpest-bei-graugans-im-alb-donau-kreis-festgestellt-1",
+      "hinweis": "FLI-Nachweis am 02.12.2026; erster Wildvogelnachweis der Saison in Baden-Württemberg."
+    },
+    {
+      "id": "gp-20261209-09187-wasserburg",
+      "ags": "09187",
+      "seuche": "hpai",
+      "kategorie": "wildvogel",
+      "tierart": "Zwei Höckerschwäne, Wasserburg a. Inn",
+      "subtyp": "HPAI (Subtyp nicht genannt)",
+      "festgestellt_am": "2026-12-09",
+      "aufgehoben_am": null,
+      "quelle": "https://samerbergernachrichten.de/ro-vogelgrippe-im-landkreis-nachgewiesen/",
+      "hinweis": "FLI-Bestätigung am 09.12.2026 laut Landratsamt Rosenheim; fünf weitere LGL-positive Wildvögel (Wasserburg, Griesstätt) noch ohne FLI-Bestätigung, nicht eingetragen."
+    },
+    {
+      "id": "nd-20261203-09571-sachsen",
+      "ags": "09571",
+      "seuche": "nd",
+      "kategorie": "wildvogel",
+      "tierart": "Verwilderte Haustauben, Sachsen b. Ansbach (und Stadt Ansbach)",
+      "subtyp": "APMV-1",
+      "festgestellt_am": "2026-12-03",
+      "aufgehoben_am": null,
+      "quelle": "https://www.flz.de/ansteckende-newcastle-krankheit-bei-tauben-rund-um-ansbach-aufgetreten/cnt-id-ps-f6740963-cd81-4907-9671-d6aa97aad98c",
+      "hinweis": "Datum ungefähr: Pressemitteilung LRA Ansbach vom 03.12.2026. Funde laut FLZ auch in der kreisfreien Stadt Ansbach (09561), dort nicht separat eingetragen."
+    },
+    {
+      "id": "nd-20261204-07211-trier",
+      "ags": "07211",
+      "seuche": "nd",
+      "kategorie": "wildvogel",
+      "tierart": "Vier Wildtauben, Trier",
+      "subtyp": "APMV-1",
+      "festgestellt_am": "2026-12-04",
+      "aufgehoben_am": null,
+      "quelle": "https://biermann-medizin.de/wildtauben-in-trier-mit-newcastle-krankheit-infiziert/",
+      "hinweis": "Datum ungefähr: Mitteilung Kreisverwaltung Trier-Saarburg/Stadt Trier, dpa 04.12.2026."
+    },
+    {
+      "id": "nd-20261208-08222-mannheim",
+      "ags": "08222",
+      "seuche": "nd",
+      "kategorie": "wildvogel",
+      "tierart": "Tote Stadttauben, Mannheim",
+      "subtyp": "APMV-1",
+      "festgestellt_am": "2026-12-08",
+      "aufgehoben_am": null,
+      "quelle": "https://www.topagrar.com/gefluegel/tote-tauben-in-mannheim-positiv-auf-newcastle-getestet-20031981.html",
+      "hinweis": "Datum ungefähr: Mitteilung der Stadt Mannheim, Meldung vom 08.12.2026."
     }
   ]
 }
